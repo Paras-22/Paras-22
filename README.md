@@ -43,10 +43,10 @@ specialisations:
 React 18 · TypeScript · Tailwind · Vite · Firebase · Gemini 2.5 Flash
 
 - Live business tool built for Chapel Downs Supermarket, in active use
-- Docket scanning with OCR and automatic product matching
-- Multi-supplier price comparison catalog
-- Supplier rep profiles with audit trails and order drafts
-- Business Insights dashboard
+- Docket scanning with OCR, optimised to ~2 Gemini API calls per docket for cost efficiency
+- Cleaned and reimported a product database of ~13,000 active SKUs into Firestore
+- Rep Directory with full editing, deletion, visit notes, and low-stock indicators
+- Multi-supplier price comparison catalog and Business Insights dashboard
 - Solved Gemini API rate-limiting (429 errors) via sequential OCR chunking
 
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-chapel--downs--supplier.web.app-2ea44f?style=for-the-badge)](https://chapel-downs-supplier.web.app)
