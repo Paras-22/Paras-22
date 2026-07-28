@@ -142,12 +142,13 @@ HTML · CSS · JavaScript · Node.js · MySQL (XAMPP)
 
 ## 🎓 Certifications & Achievements
 
-- AWS Cloud Practitioner Certification & AWS Academy Cloud Foundations badge
-- Anthropic Academy — Claude Code in Action, Building with the Claude API
+- AWS Cloud Practitioner Certification & AWS Academy Cloud Foundations badge — [Verify (Credly)](https://www.credly.com/badges/4a1fa9c2-0ea7-4522-9bce-f9f4a3ec7dc9)
+- Anthropic Academy — [Building with the Claude API (Verify)](https://verify.skilljar.com/c/xze2tvakd8j9), [Claude Code in Action (Verify)](https://verify.skilljar.com/c/rvp973si2oza)
 - Excellence Scholar Award (2025, awarded twice)
-- BCG X GenAI Job Simulation (Forage)
-- Datacom Cybersecurity Job Simulation (Forage)
-- Hugging Face Agents Course — Unit 1
+- BCG X GenAI Job Simulation (Forage) — [Verify](https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/gabev3vXhuACr48eb_SKZxezskWgmFjRvj9_6a429a55481f00fb53c2247f_1782836286798_completion_certificate.pdf)
+- Datacom Cybersecurity Job Simulation (Forage) — [Verify](https://www.theforage.com/completion-certificates/gCW7Xki5Y3vNpBmnn/yTszJTvkHFBH6zAn3_gCW7Xki5Y3vNpBmnn_6a429a55481f00fb53c2247f_1782788492402_completion_certificate.pdf)
+- Hugging Face Agents Course — Unit 1 — [Verify](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/ParasAI/2026-06-30.png)
+- LinkedIn Learning Certificates — [Verify #1](https://www.linkedin.com/learning/certificates/13046c37213f232e563bd9d53c85a0e3010b179d5bf8262dfa8dfa98bbaa8f58?u=56590297), [Verify #2](https://www.linkedin.com/learning/certificates/9a3bf2864d9f12332d3894d22a635ce3e4731fdb16c04c4b58915d08528ad9d5), [Verify #3](https://www.linkedin.com/learning/certificates/78a36907246e0d297886c8342ee98514a9aa1262ca784332143e0042ff4c04af)
 
 ---
 
